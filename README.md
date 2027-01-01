@@ -10,7 +10,6 @@ CS & AI student at Karunya Institute, Coimbatore. I build assistants that answer
 
 - [Campus security robot](https://github.com/Janicejoyel/VisionSecurityRobot): finds people and bags in the dark. Night accuracy (mAP@0.5) went from 0.46 to 0.91 after training on my own dataset. Team project.
 - [QR phishing detector](https://github.com/Janicejoyel/qr-phishing-detector): checks where a QR code really leads. 99.6% precision on 456 real links.
-- [Colabro AI Advisor](https://github.com/moses-fdo/project-finder/tree/janicejoyel): suggests a career path and gets its learning links from a database through function calling.
 
 **I work with** Python, FastAPI, PostgreSQL, Next.js, Gemini API, YOLOv8, OpenCV and scikit-learn.
 
